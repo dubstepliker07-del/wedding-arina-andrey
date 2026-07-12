@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F4EFE3">
+  <meta name="description" content="Свадебное приглашение Арины и Андрея — 6 августа, ресторан «Жан-Жак», Москва.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Свадьба Арины и Андрея">
+  <meta property="og:description" content="Приглашаем вас разделить радость главного события в нашей жизни. 6 августа, Москва.">
+  <meta property="og:image" content="assets/images/og-cover.jpg">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Свадьба Арины и Андрея</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <div class="floating-doodles" aria-hidden="true">
+    <span class="doodle doodle-heart">♡</span>
+    <span class="doodle doodle-note">♪</span>
+    <span class="doodle doodle-dot">•</span>
+    <span class="doodle doodle-heart doodle-heart--small">♥</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="В начало страницы">
+      <span class="brand__heart" aria-hidden="true">♥</span>
+      <span>Арина &amp; Андрей</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Открыть меню</span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a href="#schedule">Программа</a>
+      <a href="#venue">Место</a>
+      <a href="#dresscode">Дресс-код</a>
+      <a href="#rsvp">RSVP</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero paper-section" aria-labelledby="hero-title">
+      <div class="hero__ornament ornament-line" aria-hidden="true"></div>
+      <div class="hero__content">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow">Свадебное приглашение</p>
+          <h1 id="hero-title">
+            <span class="hero__title-small">Арина</span>
+            <span class="hero__amp">&amp;</span>
+            <span class="hero__title-small">Андрей</span>
+          </h1>
+          <p class="hero__date">
+            <span class="hero__date-number">6</span>
+            <span>августа<br><b>2026</b></span>
+          </p>
+          <p class="hero__lead">Приглашаем вас разделить радость главного события в нашей жизни</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#rsvp">Подтвердить присутствие</a>
+            <a class="button button--ghost" href="#schedule">Посмотреть программу</a>
+          </div>
+        </div>
+
+        <figure class="invitation-frame" data-reveal data-reveal-delay="120">
+          <picture class="invitation-frame__picture">
+            <source srcset="assets/images/invitation.webp" type="image/webp">
+            <img src="assets/images/invitation.jpg" width="1024" height="1280"
+              alt="Нарисованная свадебная открытка Арины и Андрея в стиле афиши французского бистро">
+          </picture>
+          <figcaption>Наша история — в штрихах, красной пастели и немного с французским акцентом.</figcaption>
+        </figure>
+      </div>
+      <div class="hero__ribbon" aria-hidden="true">Празднуем любовь!</div>
+    </section>
+
+    <section class="section intro" aria-labelledby="intro-title">
+      <div class="section-shell narrow paper-card" data-reveal>
+        <p class="section-kicker">Chers amis</p>
+        <h2 id="intro-title">Дорогие родные и друзья!</h2>
+        <p>Совсем скоро состоится день, который мы очень хотим разделить с вами. Приглашаем вас провести его вместе с нами — с французским настроением, вкусной едой, вином и музыкой.</p>
+        <p>Будем счастливы видеть вас на нашей свадьбе!</p>
+        <p class="signature">Арина и Андрей</p>
+      </div>
+    </section>
+
+    <section class="section countdown-section" aria-labelledby="countdown-title">
+      <div class="section-shell">
+        <div class="countdown-copy" data-reveal>
+          <p class="section-kicker">Rendez-vous</p>
+          <h2 id="countdown-title">До встречи осталось</h2>
+        </div>
+        <div class="countdown" id="countdown" aria-live="polite" data-reveal data-reveal-delay="80">
+          <div><strong data-count="days">00</strong><span>дней</span></div>
+          <div><strong data-count="hours">00</strong><span>часов</span></div>
+          <div><strong data-count="minutes">00</strong><span>минут</span></div>
+          <div><strong data-count="seconds">00</strong><span>секунд</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section schedule-section" id="schedule" aria-labelledby="schedule-title">
+      <div class="section-shell">
+        <header class="section-heading" data-reveal>
+          <p class="section-kicker">Le programme</p>
+          <h2 id="schedule-title">Программа дня</h2>
+          <p>Три остановки одного счастливого дня. Церемония в ЗАГСе — по желанию.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <div class="timeline__time">11:15</div>
+            <div class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 100 100" role="img">
+                <path d="M15 78h70M23 78V42h54v36M18 42h64L50 20 18 42ZM32 47v24M45 47v24M58 47v24M71 47v24" />
+                <path class="accent" d="M45 17c4-7 13-3 8 4-2 3-5 5-8 8-3-3-6-5-8-8-5-7 4-11 8-4Z"/>
+              </svg>
+            </div>
+            <div class="timeline__card paper-card">
+              <h3>Церемония в Таганском ЗАГСе</h3>
+              <p>Храм Святой Матроны</p>
+              <span class="timeline__note">Можно присоединиться по желанию</span>
+            </div>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <div class="timeline__time">14:00</div>
+            <div class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <path d="M14 77h72M23 50h54M28 50l-7 27M72 50l7 27M36 50l-2-23h16l-2 23M56 50l3-29h14l-3 29" />
+                <path class="accent" d="M38 31h10M59 26h13M31 64c12 5 25 5 38 0" />
+              </svg>
+            </div>
+            <div class="timeline__card paper-card">
+              <h3>Сбор гостей в «Жан-Жаке»</h3>
+              <p>Бокал игристого, знакомства и первые фотографии.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <div class="timeline__time">15:00</div>
+            <div class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <path d="M22 67c18-5 20-26 37-26 10 0 14 8 18 15M26 30v43M26 30l33-9v42" />
+                <circle cx="20" cy="74" r="8"/>
+                <circle cx="53" cy="68" r="8"/>
+                <path class="accent" d="M73 25c4-7 13-3 8 4-2 3-5 5-8 8-3-3-6-5-8-8-5-7 4-11 8-4Z"/>
+              </svg>
+            </div>
+            <div class="timeline__card paper-card">
+              <h3>Начало свадебного праздника</h3>
+              <p>Французское настроение, ужин, музыка и много любви.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <div class="timeline__time">21:00</div>
+            <div class="timeline__icon" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <path d="M29 25v27c0 13 9 23 21 23s21-10 21-23V25M20 25h60M36 75v10M64 75v10M31 85h38" />
+                <path class="accent" d="M64 18c4-7 13-3 8 4-2 3-5 5-8 8-3-3-6-5-8-8-5-7 4-11 8-4Z"/>
+              </svg>
+            </div>
+            <div class="timeline__card paper-card">
+              <h3>Окончание мероприятия</h3>
+              <p>Обнимаемся, прощаемся и уносим с собой тёплые воспоминания.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section venue-section" id="venue" aria-labelledby="venue-title">
+      <div class="section-shell venue-grid">
+        <div class="venue-copy" data-reveal>
+          <p class="section-kicker">Le lieu</p>
+          <h2 id="venue-title">Встречаемся в ресторане «Жан-Жак»</h2>
+          <p class="venue-address"><strong>Москва, Никитский бульвар, 12</strong></p>
+          <p>Французское бистро с красными стенами, тёплым светом, вином и камерной обстановкой. Именно здесь наша нарисованная афиша станет настоящим праздником.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="https://yandex.ru/maps/org/zhan_zhak/1006132641" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
+            <a class="button button--ghost" href="https://yandex.ru/maps/?text=%D0%96%D0%B0%D0%BD-%D0%96%D0%B0%D0%BA%2C%20%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%2C%2012" target="_blank" rel="noopener">Построить маршрут</a>
+          </div>
+        </div>
+        <div class="venue-visual" data-reveal data-reveal-delay="100">
+          <figure class="venue-photo">
+            <picture>
+              <source srcset="assets/images/venue.webp" type="image/webp">
+              <img src="assets/images/venue.jpg" alt="Красный винтажный интерьер ресторана Жан-Жак" loading="lazy">
+            </picture>
+            <figcaption>Красные стены, зеркала и свет старого парижского бистро.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="section-shell map-wrap paper-card" data-reveal>
+        <iframe
+          id="yandex-map"
+          title="Интерактивная карта ресторана Жан-Жак"
+          src="https://yandex.ru/map-widget/v1/?mode=search&text=%D0%96%D0%B0%D0%BD-%D0%96%D0%B0%D0%BA%2C%20%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%2C%2012%2C%20%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&z=16"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="section dresscode-section" id="dresscode" aria-labelledby="dresscode-title">
+      <div class="section-shell">
+        <header class="section-heading" data-reveal>
+          <picture class="restaurant-mark">
+            <source srcset="assets/images/jean-jacques-logo.webp" type="image/webp">
+            <img src="assets/images/jean-jacques-logo.png" alt="Стилизованная вывеска Жан-Жак" loading="lazy">
+          </picture>
+          <p class="section-kicker">Tenue de fête</p>
+          <h2 id="dresscode-title">Дресс-код «Жан-Жак»</h2>
+          <p>Будем рады видеть вас в благородных приглушённых оттенках, которые поддержат атмосферу французского бистро.</p>
+        </header>
+
+        <div class="swatches" aria-label="Рекомендуемая цветовая палитра">
+          <article class="swatch" style="--swatch:#91A9B7" data-reveal><span></span><h3>Дымчато-голубой</h3><code>#91A9B7</code></article>
+          <article class="swatch" style="--swatch:#496B8A" data-reveal><span></span><h3>Французский синий</h3><code>#496B8A</code></article>
+          <article class="swatch" style="--swatch:#8F9B7C" data-reveal><span></span><h3>Шалфейный</h3><code>#8F9B7C</code></article>
+          <article class="swatch" style="--swatch:#6F7658" data-reveal><span></span><h3>Оливковый</h3><code>#6F7658</code></article>
+          <article class="swatch" style="--swatch:#B98587" data-reveal><span></span><h3>Чайная роза</h3><code>#B98587</code></article>
+          <article class="swatch" style="--swatch:#8B7894" data-reveal><span></span><h3>Дымчато-лиловый</h3><code>#8B7894</code></article>
+          <article class="swatch" style="--swatch:#643F58" data-reveal><span></span><h3>Сливовый</h3><code>#643F58</code></article>
+          <article class="swatch" style="--swatch:#24354A" data-reveal><span></span><h3>Тёмно-синий</h3><code>#24354A</code></article>
+          <article class="swatch" style="--swatch:#A77C58" data-reveal><span></span><h3>Камель</h3><code>#A77C58</code></article>
+          <article class="swatch" style="--swatch:#393A3D" data-reveal><span></span><h3>Графитовый</h3><code>#393A3D</code></article>
+        </div>
+
+        <div class="dresscode-notes" data-reveal>
+          <div class="note-card note-card--important">
+            <span aria-hidden="true">♡</span>
+            <p><strong>Белый, молочный, айвори, шампань</strong> и близкие к ним оттенки предназначены только для невесты.</p>
+          </div>
+          <div class="note-card">
+            <span aria-hidden="true">✎</span>
+            <p>Желательно избегать ярко-красных и бордовых образов: они будут сливаться с интерьером ресторана.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wishes-section" aria-labelledby="wishes-title">
+      <div class="section-shell">
+        <header class="section-heading" data-reveal>
+          <p class="section-kicker">Nos souhaits</p>
+          <h2 id="wishes-title">Пожелания</h2>
+        </header>
+        <div class="wish-grid">
+          <article class="wish-card paper-card" data-reveal>
+            <div class="wish-icon envelope-icon" aria-hidden="true">
+              <svg viewBox="0 0 120 90">
+                <path d="M10 18h100v62H10zM10 20l50 36 50-36M10 78l37-34M110 78 73 44"/>
+                <path class="accent" d="M75 18c6-11 21-5 14 7-3 5-8 8-14 14-6-6-11-9-14-14-7-12 8-18 14-7Z"/>
+              </svg>
+            </div>
+            <h3>Пожелания по подаркам</h3>
+            <p>Ваше присутствие и тёплые слова — самое важное для нас. Мы будем рады вкладу в наш семейный бюджет — пожалуйста, дарите деньги, можно в креативном конверте :)</p>
+          </article>
+
+          <article class="wish-card paper-card" data-reveal data-reveal-delay="90" id="flowers-block">
+            <div class="wish-icon record-icon" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="37"/><circle cx="50" cy="50" r="10"/>
+                <path class="accent" d="M50 15a35 35 0 0 1 32 22M18 63a35 35 0 0 1-2-24"/>
+                <path d="M50 44a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/>
+              </svg>
+            </div>
+            <h3>Вместо цветов</h3>
+            <p>Пожалуйста, не переживайте о больших букетах: вместо цветов можно принести виниловую пластинку по вашему выбору и написать на ней свои пожелания.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section music-section" aria-labelledby="music-title">
+      <div class="section-shell music-card paper-card" data-reveal>
+        <div class="gramophone" aria-hidden="true">
+          <div class="gramophone__horn"></div>
+          <div class="gramophone__arm"></div>
+          <div class="gramophone__base"></div>
+        </div>
+        <div>
+          <p class="section-kicker">Un peu de musique</p>
+          <h2 id="music-title">Включить французское настроение</h2>
+          <p>Небольшой оригинальный вальс включается только по вашему желанию.</p>
+          <button class="button button--primary music-toggle" type="button" aria-pressed="false">
+            <span class="music-toggle__icon" aria-hidden="true">♪</span>
+            <span class="music-toggle__label">Включить музыку</span>
+          </button>
+          <audio id="wedding-audio" preload="none" loop src="assets/audio/french-mood.wav"></audio>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rsvp-section" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="section-shell rsvp-grid">
+        <div class="rsvp-copy" data-reveal>
+          <p class="section-kicker">Répondez, s’il vous plaît</p>
+          <h2 id="rsvp-title">Подтвердите присутствие</h2>
+          <p>Заполните форму до <strong data-rsvp-deadline>15 июля 2026 года</strong>. Она займёт две–три минуты и поможет нам всё подготовить.</p>
+          <picture class="rsvp-sketch">
+            <source srcset="assets/images/couple.webp" type="image/webp">
+            <img src="assets/images/couple.jpg" alt="Рисованная пара на свадебной открытке" loading="lazy">
+          </picture>
+        </div>
+
+        <form class="rsvp-form paper-card" id="rsvp-form" novalidate data-reveal data-reveal-delay="80">
+          <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="formStartedAt" id="form-started-at">
+
+          <div class="field">
+            <label for="full-name">Имя и фамилия <span aria-hidden="true">*</span></label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" required minlength="2">
+            <small class="field-error" id="full-name-error"></small>
+          </div>
+
+          <fieldset class="field">
+            <legend>Будете ли вы на свадьбе? <span aria-hidden="true">*</span></legend>
+            <label class="choice"><input type="radio" name="attendance" value="Да, с радостью" required> <span>Да, с радостью</span></label>
+            <label class="choice"><input type="radio" name="attendance" value="К сожалению, не смогу"> <span>К сожалению, не смогу</span></label>
+            <small class="field-error" id="attendance-error"></small>
+          </fieldset>
+
+          <div class="field">
+            <label for="ceremony">Будете ли вы на церемонии в ЗАГСе?</label>
+            <select id="ceremony" name="ceremony">
+              <option value="Да">Да</option>
+              <option value="Нет">Нет</option>
+              <option value="Пока не уверен" selected>Пока не уверен</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="allergies">Есть ли пищевые ограничения или аллергии?</label>
+            <textarea id="allergies" name="allergies" rows="3" placeholder="Например: без лактозы, аллергия на орехи"></textarea>
+          </div>
+
+          <fieldset class="field">
+            <legend>Предпочтения по напиткам</legend>
+            <div class="checkbox-grid">
+              <label class="choice"><input type="checkbox" name="drinks" value="Вино"> <span>Вино</span></label>
+              <label class="choice"><input type="checkbox" name="drinks" value="Игристое"> <span>Игристое</span></label>
+              <label class="choice"><input type="checkbox" name="drinks" value="Крепкие напитки"> <span>Крепкие напитки</span></label>
+              <label class="choice"><input type="checkbox" name="drinks" value="Безалкогольные напитки"> <span>Безалкогольные</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="song">Любимая песня, которую хотелось бы услышать</label>
+            <input id="song" name="song" type="text" placeholder="Исполнитель — название">
+          </div>
+
+          <div class="field">
+            <label for="wish">Пожелание молодожёнам</label>
+            <textarea id="wish" name="wish" rows="4"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="contact">Телефон или Telegram для связи <span aria-hidden="true">*</span></label>
+            <input id="contact" name="contact" type="text" required placeholder="+7… или @username">
+            <small class="field-error" id="contact-error"></small>
+          </div>
+
+          <label class="consent choice">
+            <input type="checkbox" name="consent" required>
+            <span>Согласен(на) передать эти данные молодожёнам для организации свадьбы.</span>
+          </label>
+          <small class="field-error" id="consent-error"></small>
+
+          <button class="button button--primary button--wide" type="submit">
+            <span class="submit-label">Подтвердить присутствие</span>
+            <span class="button-spinner" aria-hidden="true"></span>
+          </button>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-demo-note" id="form-demo-note" hidden>
+            Форма пока в демонстрационном режиме. Подключение Google Sheets описано в README.md.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section actions-section" aria-labelledby="actions-title">
+      <div class="section-shell">
+        <header class="section-heading" data-reveal>
+          <p class="section-kicker">Gardez la date</p>
+          <h2 id="actions-title">Сохраните приглашение</h2>
+        </header>
+        <div class="action-grid">
+          <button class="action-card" type="button" data-action="calendar" data-reveal>
+            <span aria-hidden="true">▣</span>
+            <strong>Добавить в календарь</strong>
+          </button>
+          <button class="action-card" type="button" data-action="address" data-reveal>
+            <span aria-hidden="true">⌖</span>
+            <strong>Сохранить адрес</strong>
+          </button>
+          <button class="action-card" type="button" data-action="organizer" data-reveal>
+            <span aria-hidden="true">✉</span>
+            <strong>Написать организаторам</strong>
+          </button>
+          <button class="action-card" type="button" data-action="telegram" data-reveal>
+            <span aria-hidden="true">↗</span>
+            <strong>Поделиться в Telegram</strong>
+          </button>
+          <button class="action-card" type="button" data-action="whatsapp" data-reveal>
+            <span aria-hidden="true">◉</span>
+            <strong>Поделиться в WhatsApp</strong>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="section-shell narrow">
+        <header class="section-heading" data-reveal>
+          <p class="section-kicker">Questions fréquentes</p>
+          <h2 id="faq-title">Частые вопросы</h2>
+        </header>
+
+        <div class="faq-list">
+          <details data-reveal>
+            <summary>Можно ли приехать только в ресторан?</summary>
+            <p>Да. Церемония в ЗАГСе — дополнительная часть программы. Будем ждать вас в «Жан-Жаке» к 14:00.</p>
+          </details>
+          <details data-reveal>
+            <summary>Обязательно ли посещать ЗАГС?</summary>
+            <p>Нет. Выберите удобный вариант в форме подтверждения присутствия.</p>
+          </details>
+          <details data-reveal>
+            <summary>Можно ли взять сопровождающего?</summary>
+            <p>Пожалуйста, заранее согласуйте это с Ариной и Андреем или напишите организаторам.</p>
+          </details>
+          <details data-reveal>
+            <summary>Какой дресс-код?</summary>
+            <p>Приглушённые оттенки French Bistro. Белый и близкие к нему цвета остаются за невестой; ярко-красный и бордовый лучше не выбирать.</p>
+          </details>
+          <details data-reveal>
+            <summary>Где припарковаться?</summary>
+            <p>Ресторан находится в центре Москвы, где парковочные места ограничены. Советуем заранее проверить городские парковки или приехать на такси и общественном транспорте.</p>
+          </details>
+          <details data-reveal>
+            <summary>До какого числа нужно подтвердить присутствие?</summary>
+            <p>Пожалуйста, отправьте ответ до <span data-rsvp-deadline>15 июля 2026 года</span>.</p>
+          </details>
+          <details data-reveal>
+            <summary>К кому обратиться с вопросами?</summary>
+            <p>Нажмите «Написать организаторам» выше. Контакт легко заменяется в файле config.js.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section finale paper-section" aria-labelledby="finale-title">
+      <div class="section-shell finale__inner" data-reveal>
+        <picture class="finale__logo">
+          <source srcset="assets/images/jean-jacques-logo.webp" type="image/webp">
+          <img src="assets/images/jean-jacques-logo.png" alt="Жан-Жак">
+        </picture>
+        <p class="section-kicker">À très bientôt</p>
+        <h2 id="finale-title">До встречи 6 августа!</h2>
+        <p>С любовью,</p>
+        <p class="signature signature--large">Арина и Андрей</p>
+        <div class="finale__heart" aria-hidden="true">♥</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Свадебное приглашение Арины и Андрея · Москва · 6 августа 2026</p>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

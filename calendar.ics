@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArinaAndAndrey//Wedding Invitation//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arina-andrey-wedding-20260806@invitation
+DTSTAMP:20260712T090000Z
+DTSTART;TZID=Europe/Moscow:20260806T140000
+DTEND;TZID=Europe/Moscow:20260806T210000
+SUMMARY:Свадьба Арины и Андрея
+LOCATION:Ресторан «Жан-Жак», Москва, Никитский бульвар, 12
+DESCRIPTION:Сбор гостей в 14:00. Начало свадьбы в 15:00. Церемония по желанию: 11:15, Таганский ЗАГС — храм Святой Матроны.
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:До свадьбы Арины и Андрея осталась неделя
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Свадьба Арины и Андрея уже завтра
+END:VALARM
+END:VEVENT
+END:VCALENDAR
